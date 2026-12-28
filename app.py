@@ -9,8 +9,9 @@ import matplotlib.pyplot as plt
 from PIL import Image, ImageOps
 
 BASE_DIR = Path(__file__).resolve().parent
+
 DATA_DIR = BASE_DIR / "dataset"
-MODEL_DIR = BASE_DIR / "models"
+MODEL_DIR = BASE_DIR
 
 MODEL_PATH = MODEL_DIR / "food_model.keras"
 METRICS_PATH = MODEL_DIR / "metrics.json"
